@@ -1,0 +1,168 @@
+-- ClassDefinitions.lua
+-- Defines every base and evolved class in the dungeon crawler
+
+return {
+    -- Base Classes
+    Warrior = {
+        displayName = "Warrior",
+        description = "Stalwart melee fighter with high durability.",
+        evolutions = { "Ronin", "VoidKnight", "Vanguard" },
+        WeaponType = "Sword",
+        AbilityFile = "Warrior.Base",
+        Stats = {
+            MaxHealth          = 165,
+            HealthRegen        = 0,
+            MaxMana            = 100,
+            ManaRegen          = 0.05,
+            PhysicalDamage     = 0,
+            MagicPower         = 0,
+            PhysicalResistance = 0,
+            MagicResistance    = 0,
+            WalkSpeed          = 16,
+        },
+    },
+    Ranger = {
+        displayName = "Ranger",
+        description = "Agile ranged attacker, excels at kiting.",
+        evolutions = { "Beastmaster", "Hunter" },
+        WeaponType = "Bow",
+        AbilityFile = "Ranger.Base",
+        Stats = {
+            MaxHealth          = 150,
+            HealthRegen        = 0,
+            MaxMana            = 120,
+            ManaRegen          = 0.05,
+            PhysicalDamage     = 0,
+            MagicPower         = 0,
+            PhysicalResistance = 0,
+            MagicResistance    = 0,
+            WalkSpeed          = 17,
+        },
+    },
+    Mage = {
+        displayName = "Mage",
+        description = "Master of arcane arts—powerful but fragile.",
+        evolutions = { "Warlock", "Necromancer", "Voidcaller" },
+        WeaponType = "Staff",
+        AbilityFile = "Mage.Base",
+        Stats = {
+            MaxHealth          = 120,
+            HealthRegen        = 0,
+            MaxMana            = 180,
+            ManaRegen          = 0.10,
+            PhysicalDamage     = 0,
+            MagicPower         = 0,
+            PhysicalResistance = 0,
+            MagicResistance    = 0,
+            WalkSpeed          = 16,
+        },
+    },
+    Support = {
+        displayName = "Support",
+        description = "Support specialist with deployables and utility gadgets.",
+        evolutions = { "Bioengineer", "Sentinel", "Puppeteer" },
+        WeaponType = "Gadget",
+        AbilityFile = "Support.Base",
+        Stats = {
+            MaxHealth          = 140,
+            HealthRegen        = 0,
+            MaxMana            = 150,
+            ManaRegen          = 0.10,
+            PhysicalDamage     = 0,
+            MagicPower         = 0,
+            PhysicalResistance = 0,
+            MagicResistance    = 0,
+            WalkSpeed          = 16,
+        },
+    },
+    Striker = {
+        displayName = "Striker",
+        description = "Close‑quarters brawler with high burst potential.",
+        evolutions = { "Frostfang", "Voidwarden", "Monk" },
+        WeaponType = "Fist",
+        AbilityFile = "Striker.Base",
+        Stats = {
+            MaxHealth          = 160,
+            HealthRegen        = 0,
+            MaxMana            = 110,
+            ManaRegen          = 0.05,
+            PhysicalDamage     = 0,
+            MagicPower         = 0,
+            PhysicalResistance = 0,
+            MagicResistance    = 0,
+            WalkSpeed          = 17,
+        },
+    },
+
+    -- Evolved Classes
+    Ronin = {
+        displayName = "Ronin",
+        description = "Glass cannon katana master focused on bleed and precision.",
+        AbilityFile = "RoninAbilities",
+    },
+    VoidKnight = {
+        displayName = "Void Knight",
+        description = "Sustain bruiser channeling void energy to tank and deal damage.",
+        AbilityFile = "VoidKnightAbilities",
+    },
+    Vanguard = {
+        displayName = "Vanguard",
+        description = "Stalwart defender who taunts enemies and protects allies.",
+        AbilityFile = "VanguardAbilities",
+    },
+    Beastmaster = {
+        displayName = "Beastmaster",
+        description = "Dual‑form ranger commanding a primal companion.",
+        AbilityFile = "BeastmasterAbilities",
+    },
+    Hunter = {
+        displayName = "Hunter",
+        description = "Precision marksman excelling at marking and executing targets.",
+        AbilityFile = "HunterAbilities",
+    },
+    Warlock = {
+        displayName = "Warlock",
+        description = "Tentacle‑wielding caster with eldritch resilience and debuffs.",
+        AbilityFile = "WarlockAbilities",
+    },
+    Voidcaller = {
+        displayName = "Voidcaller",
+        description = "Reckless sorcerer trading vitality for devastating void magic.",
+        AbilityFile = "VoidcallerAbilities",
+    },
+    Necromancer = {
+        displayName = "Necromancer",
+        description = "Warlord of the dead, commanding skeletal legions and death magic.",
+        AbilityFile = "NecromancerAbilities",
+    },
+    Bioengineer = {
+        displayName = "Bioengineer",
+        description = "Healer deploying nanobots and advanced medical tech.",
+        AbilityFile = "BioengineerAbilities",
+    },
+    Sentinel = {
+        displayName = "Sentinel",
+        description = "Lightning tank in an arc‑powered exosuit with shock defenses.",
+        AbilityFile = "SentinelAbilities",
+    },
+    Puppeteer = {
+        displayName = "Puppeteer",
+        description = "Manipulator of tethers, sharing buffs and debuffs tactically.",
+        AbilityFile = "PuppeteerAbilities",
+    },
+    Frostfang = {
+        displayName = "Frostfang",
+        description = "Ice predator commanding clones and freezing powers.",
+        AbilityFile = "FrostfangAbilities",
+    },
+    Voidwarden = {
+        displayName = "Voidwarden",
+        description = "Void tank harnessing dark energy for protection and retaliation.",
+        AbilityFile = "VoidwardenAbilities",
+    },
+    Monk = {
+        displayName = "Monk",
+        description = "Balanced striker mastering elemental imbues and martial arts.",
+        AbilityFile = "MonkAbilities",
+    },
+}

@@ -1,0 +1,3 @@
+[submodule "Projects/Flipper"]
+	path = Projects/Flipper
+	url = https://github.com/Reselim/Flipper
